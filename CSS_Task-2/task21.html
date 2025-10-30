@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .all{
+         display: flex;
+         text-align: center;
+        }
+        .alll{
+            margin: auto;
+            display: flex;
+            text-align: center;
+        }
+        .card{
+            width: 200px;
+            height: 250px;
+            border: 2px solid;
+            margin: 20px;
+        }
+        .same{
+            width: 100px;
+            height: 100px;
+            border: 2px solid;
+            border-radius: 50%;
+            margin:auto;
+        }
+        h1{
+            text-align: center;
+        }
+        #cn{
+            background-color: red;
+        }
+        #hc{
+            background-color: #1234af;
+        }
+        #rgb{
+            background-color: rgb(123,123,123);
+        }
+        #rgba{
+            background-color: rgba(130,220,180,0.7);
+        }
+        #hsl{
+            background-color: hsl(50,60%,90%);
+        }
+        #hsla{
+            background-color: hsla(50,120%,60%,0.5);
+        }
+        #lg{
+            background: linear-gradient(to right ,rgb(77, 126, 167),white);
+        }
+        #rlg{
+            background: repeating-linear-gradient(to left, rgb(154, 98, 13),white 30px);
+        }
+        #rg{
+            background: radial-gradient(rgb(140, 79, 178),white);
+        }
+        #rrg{
+            background: repeating-radial-gradient(rgb(51, 150, 71),white 30px);
+        }
+    </style>
+</head>
+<body>
+    <center><h1>Color Theory</h1></center>
+    <p>Color theory is a set of principles used to understand how colors interact, mix, and affect visual perception. It plays a crucial role in art, design, and branding, helping creators choose color combinations that are aesthetically pleasing and emotionally impactful. At the core of color theory is the color wheel, which organizes colors into primary (red, blue, yellow), secondary (green, orange, purple), and tertiary colors (mixes of primary and secondary). Colors are also categorized by their temperature—warm colors (like red, orange, yellow) tend to evoke energy and excitement, while cool colors (like blue, green, purple) create a calming effect. Different color schemes such as complementary (opposite on the wheel), analogous (side by side), and triadic (three evenly spaced) help designers build harmonious palettes. Additionally, understanding hue, saturation, and brightness allows for fine-tuning the mood and tone of a design. Color theory is not just about aesthetics; it also influences usability, readability, and user experience in digital and print media.</p>
+   <div class="all">
+    <div class="card">
+        <h1>Color Name</h1>
+        <div id="cn" class="same"> </div>
+    </div>
+     <div class="card">
+        <h1>Hexadecimal</h1>
+        <div id="hc" class="same"> </div>
+    </div>
+     <div class="card">
+        <h1>RGB</h1>
+        <div id="rgb" class="same"> </div>
+    </div>
+     <div class="card">
+        <h1>RGBA</h1>
+        <div id="rgba" class="same"> </div>
+    </div>
+     <div class="card">
+        <h1>HSL</h1>
+        <div id="hsl" class="same"> </div>
+    </div>
+     <div class="card">
+        <h1>HSLA</h1>
+        <div id="hsla" class="same"> </div>
+    </div>
+   </div>
+   <div class="alll">
+    <div class="card">
+        <h2>Linear Gradient</h2>
+        <div class="same" id="lg"></div>
+    </div>
+    <div class="card">
+        <h2>Repeat Linear Gradient</h2>
+        <div class="same" id="rlg"></div>
+    </div>
+    <div class="card">
+        <h2>Radial Gradient</h2>
+        <div class="same" id="rg"></div>
+    </div>
+    <div class="card">
+        <h2>Repeat Radial Gradient</h2>
+        <div class="same" id="rrg"></div>
+    </div>
+   </div>
+</body>
+</html>

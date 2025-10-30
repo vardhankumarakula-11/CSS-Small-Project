@@ -1,0 +1,16 @@
+.a{
+    background-color: bisque;
+    padding: 2;
+    width: 250px;
+    border: 2px solid black;
+    margin: 10px;
+}
+#mv{
+    background-color: rgb(145, 29, 54);
+    padding: 2;
+    width: 150;
+    border: 2px solid black;
+}
+.all{
+    display: flex;
+}

@@ -1,0 +1,45 @@
+span{
+    color: rgb(229, 90, 171);
+    font-weight: bold;
+}
+#text{
+    color: black;
+}
+.first > li{
+    color: rgb(41, 158, 117);
+}
+h2 + p{
+    color: rgb(114, 89, 225);
+}
+h1 ~ p{
+    color: rgb(35, 149, 73);
+}
+li:first-child{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+li:last-child{
+    font-family: 'Courier New', Courier, monospace;
+}
+button:hover{
+    background-color: yellow;
+    font: black;
+}
+input:focus{
+    background-color: rgb(188, 197, 139);
+}
+
+.v::first-line{
+    color: green;
+}
+.v::first-letter{
+    color: red;
+    font-size: 100px;
+    font-weight: bold;
+}
+.Welcome::after{
+    content: " 😁 ";
+}
+.ten::selection{
+    background-color: rgb(138, 50, 50);
+    color: white;
+}

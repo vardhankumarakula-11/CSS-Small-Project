@@ -1,0 +1,47 @@
+.top{
+    color: rgb(255, 254, 254);
+    border: 2px solid;
+    background-color: rgb(48, 109, 171);
+    width: 600px;
+    margin: auto;
+    position:sticky;
+    top: 0px;
+}
+.topp{
+    display: flex;
+    list-style-type:none ;
+    justify-content: space-evenly;
+    text-decoration:none;
+    position: sticky;
+}
+.all
+{
+    display: flex;
+
+}
+.card{
+    text-align: center;
+    border: 2px solid;
+    width: 400px;
+    height: 400px;
+    padding: 20px;
+    background-color:rgb(208, 234, 252);
+    margin: 10px;
+    box-sizing:border-box;
+}
+.card:hover{
+    background-color: rgb(10, 193, 248);
+    border-radius: 15% ;
+    box-shadow: 10px 10px 10px rgb(6, 35, 99);
+    color: aliceblue;
+}
+li{
+    color: aliceblue;
+}
+button{
+    background-color: black;
+    color: white;
+}
+img{
+    border-radius: 15px;
+}

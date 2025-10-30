@@ -1,0 +1,116 @@
+.nav{
+    height: 60px;
+    background-color: black;
+    color: aliceblue;
+    /* border-radius: 20px; */
+    justify-content: space-between;
+    padding: 10px 70px;
+    position:sticky;
+    top: 0px;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+a{
+    text-decoration:none;
+    color: rgb(254, 253, 253);
+    justify-content: space-evenly;
+    padding:0px 15px 0px 0px;
+ 
+}
+.aboutsection{
+  align-content: end;
+}
+.img{
+    height: 350px;
+    background-image: url("https://images.pexels.com/photos/34389802/pexels-photo-34389802.jpeg");
+    background-size: cover;
+    background-position: center;
+    /* border-radius: 30px; */
+    color: aliceblue;
+    text-align: center;
+    padding-top: 2px;
+}
+.img h1{
+    padding-top: 100px;
+}
+.fd{
+    text-align: center;
+    padding: 100px 0px 0px 0px;
+}
+.a{
+    height: 270px;
+    width: 200px;
+    background-color: rgb(244, 239, 231);
+    text-align: center;
+    padding: 10px;
+    margin: 0px 0px 25px 0px;
+    border-radius: 10px;
+}
+a:hover{
+    color: rgb(209, 123, 38);
+}
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-content: space-evenly;
+    margin: auto;
+    padding: 0px 200px;
+    /* position: relative; */
+    
+}
+button{
+    background-color: rgb(184, 128, 45);
+    color: aliceblue;
+    border-color: rgb(71, 69, 67);;
+    border-radius: 40px;
+}
+.a:hover{
+    transform: scale(1.06);
+    box-shadow: 4px 6px 8px rgb(234, 207, 164);
+    position: static;
+}
+.reviewsection{
+    background-color: rgb(247, 245, 243);
+    height: 220px;
+    padding: 20px 150px;
+    margin: 30px 0px 0px 0px;
+    box-sizing: border-box;
+}
+.reviewsection h2{
+    text-align: center;
+}
+.reviews img{
+    float: left;
+    border-radius: 50px;
+    margin: 0px 10px 0px 0px;
+}
+.reviews{
+    background-color: white;
+    width:300px ;
+    height: 80px;
+    padding: 15px 10px;
+    border-radius: 10px;
+}
+.reviews h5{
+    text-align: end;
+}
+
+#flex{
+    display: flex;
+    justify-content: space-evenly;
+}
+footer{
+    display:flex;
+    background-color: black;
+    color: white;
+    justify-content: space-between;
+    padding: 0px 35px;
+}
+footer div{
+    align-content: center;
+}
+i:hover{
+    color: rgb(209, 123, 38);
+}
