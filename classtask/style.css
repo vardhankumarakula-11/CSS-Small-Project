@@ -1,0 +1,14 @@
+img{
+    border-radius: 10px;
+    text-align: center;
+    margin: 30px;
+}
+body{
+    text-align: center;
+    align-content: center;
+}
+@media screen and (orientation: landscape) {
+    img{
+        float: right;
+    }
+}

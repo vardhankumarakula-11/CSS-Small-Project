@@ -1,0 +1,73 @@
+.all{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+}
+.lion{
+    border: 5px solid green;
+    width: 250px;
+    height:400px ;
+    text-align: center;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 6px black;
+    background: linear-gradient(rgb(211, 99, 47),white,green);
+}
+.peacock{
+    border: 5px solid green;
+    width: 250px;
+    height: 400px;
+    text-align: center;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 6px black;
+    background: linear-gradient(rgb(211, 99, 47),white,green);
+}
+button{
+    background-color: green;
+    color: white;
+    border-color: yellow;
+    border-radius: 6px;
+    padding: 7px;
+}
+button:hover{
+    color: green;
+    background-color: white;
+    box-shadow: 2px 4px 6px black;
+    background: linear-gradient(rgb(222, 169, 71),white);
+}
+.lion:hover{
+    transform:scale(1.13)
+}
+.peacock:hover{
+    transform:scale(1.13)
+}
+h2{
+    animation-name: move;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;    
+}
+@keyframes move{
+    0%{
+        transform: translate(0px);
+        color: rgb(171, 54, 15);
+    }
+    25%{
+        transform: translate(20px);
+        color: rgb(58, 12, 224);
+    }
+    50%{
+        transform: translate(30px);
+        color: black;
+    }
+    75%{
+        transform: translate(20px);
+        color: white;
+    }
+    100%{
+        transform: translate(0px);
+        color: rgb(16, 173, 208);
+    }
+}
